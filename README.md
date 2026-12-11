@@ -1,33 +1,44 @@
-# Sales Data Analysis Project
+# SalesVision – Sales Data Analytics & Insights
 
-A data analytics portfolio project analysing 10,000 synthetic sales transactions using Python, Pandas, SQL Server, and Matplotlib.
+A data analytics portfolio project analysing 10,000 sales records using Python, Pandas, NumPy, SQL Server and Power BI.
 
 ## Project Overview
 
-This project explores sales performance, profitability, customer behaviour, product performance, regional trends, and payment methods.
+SalesVision is a sales data analytics project focused on analysing business performance through data exploration, SQL queries, visualisation and interactive dashboards.
 
-**Note:** The dataset contains synthetic data generated for learning and portfolio purposes. It does not contain real customer transactions.
+The project uses a dataset containing 10,000 sales transactions to explore sales trends, product performance, regional performance, customer segments and profitability.
 
-## Tools and Technologies
+It demonstrates the complete data analysis workflow, from data generation and validation to SQL analysis and interactive Power BI dashboard development.
 
-- Python
-- Pandas
-- Matplotlib
-- SQL Server
-- SQL Server Management Studio (SSMS)
-- CSV
-- Git and GitHub
+## Technologies Used
+
+- **Python:** Data analysis and data processing
+- **Pandas & NumPy:** Data manipulation and analysis
+- **Matplotlib:** Data visualisation
+- **SQL Server:** Data querying and business analysis
+- **Power BI:** Interactive dashboard development
+- **DAX:** Measures and calculated columns
+- **Power Query:** Data preparation
+- **Microsoft Excel:** Data handling
+- **Git & GitHub:** Version control and project hosting
 
 ## Dataset Information
 
 - Total records: 10,000
+- Total columns: 12
 - Unique customers: 999
 - Products: 10
 - Regions: 5
 - Payment methods: 5
 - Data period: January–December 2025
+- Missing values: 0
+- Duplicate Order IDs: 0
 
 ## Python Analysis
+
+Performed Python-based data analysis using Pandas, NumPy and Matplotlib.
+
+Key activities include:
 
 - Data generation and validation
 - Data cleaning and exploration
@@ -42,50 +53,127 @@ This project explores sales performance, profitability, customer behaviour, prod
 
 ## SQL Analysis
 
-Completed 25 SQL business analysis lessons covering:
+Completed 25 SQL business analysis lessons using SQL Server.
 
+Topics covered:
+
+- SELECT, WHERE and ORDER BY
 - Aggregate functions
-- GROUP BY and ORDER BY
+- GROUP BY
+- Joins and subqueries
+- Common Table Expressions (CTEs)
 - Profit margin calculations
-- Product, category, and regional analysis
+- Product, category and regional analysis
 - Payment method analysis
 - Average Order Value (AOV)
-- Monthly, quarterly, and yearly analysis
+- Monthly, quarterly and yearly analysis
 - Highest and lowest transactions
-- Final business summary
+- Business performance summary
 
-SQL queries are available in `sql/SalesSenseAI_V2_Queries.sql`.
+SQL queries are available in:
 
-## Key Business Findings
+`sql/SalesSenseAI_V2_Queries.sql`
+
+## Key Business Insights
 
 | Metric | Result |
 |---|---:|
 | Total Orders | 10,000 |
 | Unique Customers | 999 |
-| Total Sales | 309,208,150 |
-| Total Profit | 58,168,321.57 |
+| Total Sales | ₹30.92 Crore |
+| Total Profit | ₹5.82 Crore |
 | Overall Profit Margin | 18.81% |
-| Average Order Value | 30,920.82 |
-| Highest Transaction | 275,000 |
-| Lowest Transaction | 100 |
+| Average Order Value | ₹30,920.82 |
+| Highest Transaction | ₹2,75,000 |
+| Lowest Transaction | ₹100 |
+| Best-Selling Product | Laptop |
+| Best-Performing Region | South |
+| Highest Sales Month | October |
+| Best-Performing Payment Mode | Net Banking |
+
+## Power BI Dashboard
+
+Developed a three-page interactive Power BI dashboard to analyse business performance and present key insights.
+
+### Page 1: Executive Overview
+
+- Overall sales, profit, orders and average order value KPIs
+- Monthly sales trends
+- Quarterly sales performance
+- Regional sales performance
+- Sales contribution by category
+- Interactive Region and Order Date slicers
+
+### Page 2: Product & Regional Analysis
+
+- Total products and quantity sold
+- Average selling price
+- Best-selling product
+- Top 5 products by sales
+- Sales by product category
+- Product profit analysis
+- Product quantity analysis
+
+### Page 3: Customer & Profitability Analysis
+
+- Total customer analysis
+- High, medium and low-value customer segmentation
+- Customer segment breakdown
+- Top 10 customers by sales
+- Profit by payment mode
+- Profit margin by category
+- Sales by customer segment
+
+## Dashboard Preview
+
+### 1. Executive Overview
+
+![Executive Overview](dashboard_screenshots/Executive_Overview.png)
+
+### 2. Product & Regional Analysis
+
+![Product & Regional Analysis](dashboard_screenshots/Product_Regional_Analysis.png)
+
+### 3. Customer & Profitability Analysis
+
+![Customer & Profitability Analysis](dashboard_screenshots/Customer_Profitability_Analysis.png)
 
 ## Project Structure
 
-- `generate_sales_data.py` – Generates and validates the dataset.
-- `sales_analysis.py` – Performs Python-based sales analysis.
-- `sales_data_v2.csv` – Contains the generated sales dataset.
-- `reports/` – Contains 16 exported CSV reports and 14 PNG visualisations.
-- `sql/` – Contains the SQL analysis queries.
+```text
+SalesData-Analysis-Project/
+│
+├── generate_sales_data.py
+├── sales_analysis.py
+├── sales_data_v2.csv
+├── SalesData_Analysis_Dashboard.pbix
+├── README.md
+│
+├── dashboard_screenshots/
+│   ├── Executive_Overview.png
+│   ├── Product_Regional_Analysis.png
+│   └── Customer_Profitability_Analysis.png
+│
+├── reports/
+│   ├── CSV analysis reports
+│   └── PNG visualisations
+│
+└── sql/
+    └── SalesSenseAI_V2_Queries.sql
+```
 
 ## Learning Outcomes
 
-- Practised Python-based data analysis.
-- Developed SQL querying skills.
-- Analysed business performance using sales data.
-- Created visual reports and business insights.
-- Gained hands-on experience working with a larger dataset.
+- Gained practical experience in Python-based data analysis.
+- Developed SQL querying and business analysis skills.
+- Practised data cleaning, validation and exploratory data analysis.
+- Created interactive dashboards using Power BI.
+- Used DAX measures and calculated columns.
+- Analysed business performance and identified key insights.
+- Gained experience in managing projects using Git and GitHub.
 
 ## Project Purpose
 
-This project demonstrates practical data analytics skills and supports preparation for entry-level Data Analyst opportunities.
+This project demonstrates practical data analytics skills by combining Python, SQL Server and Power BI to transform sales data into meaningful business insights.
 
+It showcases the data analysis workflow from data preparation and exploration to business reporting and dashboard development.
